@@ -21,7 +21,8 @@ Senior Software Development Engineer at Suchi Semicon, with 3+ years of experien
 - Magic Box Falcon – Gradebook
 
 ## Live Portfolio
-Visit my portfolio website: [Add your GitHub Pages URL]
+Visit my portfolio website:
+https://kajalsingh1223.github.io/kajal-portfolio/
 
 ## Contact
 Kajal Kumari
